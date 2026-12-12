@@ -1,50 +1,60 @@
 # QR Code Generator and Scanner
 
-A lightweight, offline-first desktop GUI application built with Python and Tkinter that lets you create and decode QR codes in one unified interface.
+A lightweight desktop app for making and reading QR codes, built with Python and Tkinter. It works fully offline, so there's no internet connection or account needed.
 
-## Overview
-Instead of relying on ad-heavy websites or separate tools, this app brings QR generation and scanning together into a clean, three-tab workspace. Everything runs locally on your machine—no links, images, or camera feeds are ever uploaded to external servers.
+## Why I made it
 
-## Features
+Most QR tools are either buried in ads or split across separate apps. This one puts a generator and a scanner side by side in a single window. Everything runs on your own machine, and nothing you type, save, or scan (including your webcam feed) is ever uploaded anywhere.
 
-### 1. Home Tab
-* Simple welcome screen and quick guide explaining how to navigate between tools.
+## What's in the app
 
-### 2. QR Generator Tab
-* **Instant Generation:** Enter any URL or custom text to generate a crisp QR code in seconds.
-* **Live Preview:** Displays the generated QR code directly inside the app window.
-* **Local Export:** Automatically saves the generated QR code as a high-contrast `.png` image (`qrcode.png`) ready for sharing or printing.
+The window has three tabs:
 
-### 3. QR Scanner Tab
+**Home**
+A short welcome screen with a quick guide to the other two tabs.
 
-* **Live Webcam Scanner:** Uses real-time computer vision to detect and decode QR codes directly through your webcam feed, automatically stopping once a code is read.
-* **Easy Copy Output:** Displays the decoded text inside an interactive text box so you can quickly highlight and copy the result.
+**QR Generator**
+- Type in a URL or any text and get a QR code right away.
+- The code shows up as a preview inside the app.
+- It's saved automatically as `qrcode.png`, ready to share or print.
 
-## Built With
-* **Python 3**
-* **Tkinter & ttk** — Tabbed desktop graphical user interface
-* **qrcode & Pillow (PIL)** — QR code creation and image rendering
-* **OpenCV (`cv2`)** — Image decoding and live webcam QR detection
+**QR Scanner**
+- Point your webcam at a QR code and the app reads it live, then stops scanning once it has a result.
+- The decoded text appears in a box, so you can select it and copy it.
 
-## Download & Run (Windows `.exe`)
-1. Go to the [**Releases**](https://github.com) section on the right side of this repository.
-2. Download the latest `.exe` file.
-3. Double-click the file to launch the app (no Python installation required).
+## Built with
 
-## Run from Source
-1. **Clone the repository:**
+- **Python 3**
+- **Tkinter and ttk** for the tabbed interface
+- **qrcode and Pillow** for creating and rendering QR images
+- **OpenCV (`cv2`)** for decoding and live webcam detection
+
+## Download for Windows
+
+If you just want to use it, you don't need Python:
+
+1. Open the [Releases page](https://github.com/1tubeligh27-gif/QR/releases).
+2. Download the latest `.exe`.
+3. Double-click it to launch.
+
+## Run from source
+
+1. Clone the repo:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/1tubeligh27-gif/QR.git
    cd QR
    ```
 
-2. **Install the required libraries:**
+2. Install the dependencies:
    ```bash
    pip install qrcode[pil] pillow opencv-python
    ```
 
-3. **Run the application:**
+3. Start the app:
    ```bash
    python qre.py
    ```
-   AI IS USED TO CREATE README
+
+## A note on this README
+
+This README was written with the help of AI.
