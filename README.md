@@ -1,47 +1,21 @@
 QR Code Generator & Scanner
-A small desktop app that makes QR codes and reads them too—no internet required.
 
-What's This?
-Two tools in one window. Type some text or a link, get a QR code. Or drop in a QR code image, get the text back out. That's it. No ads, no sign-ups, no sending your stuff to some server somewhere. Everything happens on your own computer.
+A simple desktop app for making and reading QR codes offline. No internet connection needed.
 
-The Tabs
-Home
-A quick hello and a short guide to the other two tabs. Nothing exciting—just so you're not confused when the app opens.
+What's Inside
 
-QR Generator
-Type whatever you want to encode—a URL, a message, your Wi-Fi password, anything. The QR code shows up right away in the preview. Like it? Save it as a PNG wherever you want on your machine.
+• Home: A quick welcome screen that points you to the main tools so you aren't dropped in blind.
+• QR Generator: Type in a link, a note, your Wi-Fi password, or whatever else you need. A preview pops up right away, and you can save it as a PNG wherever you like.
+• QR Scanner: Drop in a saved QR code image and the app will read what's inside. (Webcam scanning is on my to-do list for later so you can just hold a code up to your screen).
 
-QR Scanner
-Got a QR code image saved somewhere? Load it in and the app tells you what's inside. Camera scanning is on the to-do list, for when you want to point at a code instead of loading a file.
+Setup
 
-Getting It Running
-You'll need Python installed, then:
-
+Make sure you have Python installed, then grab the required packages:
 bash
 pip install qrcode[pil] pillow pyzbar opencv-python
-Quick heads-up on pyzbar—it needs a little system library under the hood:
-
-Windows: You probably already have it (Visual C++ Redistributable). If not, grab it from Microsoft.
-
-Linux: sudo apt install libzbar0
-
-macOS: brew install zbar
-
-Then just run the app:
-
+Use code with caution.
+One small catch with pyzbar—it relies on a background system library to work:
+• Windows: You probably already have the Visual C++ Redistributable installed. If the app complains, just download it from Microsoft.
+Once that's set, fire up the app:
 bash
 python qr_app.py
-Why Use This?
-Private by default—nothing leaves your computer
-
-No clutter—no ads, no popups, no "subscribe to continue"
-
-One place—generate and scan without switching tools
-
-Known Quirks
-Camera scanning isn't built yet (image files only for now)
-
-Generated QR codes default to error correction level M—good enough for most cases, but you can tweak it in the code if you need more resilience
-
-License
-Do whatever you want with it. It's a small tool, not a product.
