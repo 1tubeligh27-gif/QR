@@ -1,12 +1,7 @@
 QR Code Generator & Scanner
 
-A simple desktop app for making and reading QR codes offline. No internet connection needed.
+I bult a simple desktop app for making and reading QR codes offline. No internet connection needed. You can cerate QR Code and share it to your friends 
 
-What's Inside
-
-• Home: A quick welcome screen that points you to the main tools so you aren't dropped in blind.
-• QR Generator: Type in a link, a note, your Wi-Fi password, or whatever else you need. A preview pops up right away, and you can save it as a PNG wherever you like.
-• QR Scanner: Drop in a saved QR code image and the app will read what's inside. (Webcam scanning is on my to-do list for later so you can just hold a code up to your screen).
 
 Setup
 
