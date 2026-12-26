@@ -13,4 +13,4 @@ One small catch with pyzbar—it relies on a background system library to work:
 • Windows: You probably already have the Visual C++ Redistributable installed. If the app complains, just download it from Microsoft.
 Once that's set, fire up the app:
 bash
-python qr_app.py
+python qre.py
